@@ -13,8 +13,4 @@ mybatis的一级缓存是SQLSession级别的缓存，在操作数据库时需要
 当一个SqlSession结束后该SqlSession中的一级缓存也就不存在了，Mybatis默认开启一级缓存，不需要进行任何配置。
 
 注意：Mybatis的缓存机制是基于id进行缓存，也就是说Mybatis在使用HashMap缓存数据时，是使用对象的id作为key，而对象作为value保存
---------------------- 
-作者：罗卜丝粉 
-来源：CSDN 
-原文：https://blog.csdn.net/zouxucong/article/details/68947052?utm_source=copy 
-版权声明：本文为博主原创文章，转载请附上博文链接！
+ 
